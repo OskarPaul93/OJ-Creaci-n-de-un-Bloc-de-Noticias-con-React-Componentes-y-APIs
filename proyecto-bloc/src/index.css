@@ -1,0 +1,194 @@
+/* ===========================
+   IMPORTAR FUENTE
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap');
+
+/* ===========================
+   ESTILOS GENERALES
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", "Roboto", sans-serif;
+    background: #f4f7fb;
+    color: #2d3748;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+.header {
+    background: linear-gradient(135deg, #0f4c81, #1f6fb2);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.header p {
+    margin-top: 8px;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* ===========================
+   CONTENEDOR PRINCIPAL
+=========================== */
+main {
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ===========================
+   GRID DE NOTICIAS
+=========================== */
+.grid-noticias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 28px;
+}
+
+/* ===========================
+   TARJETAS
+=========================== */
+.card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    transition: all 0.35s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid #edf2f7;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.14);
+}
+
+.card h2 {
+    color: #0f4c81;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-transform: capitalize;
+    line-height: 1.4;
+}
+
+.card p {
+    color: #4a5568;
+    font-size: 0.97rem;
+    margin-bottom: 24px;
+    flex-grow: 1;
+    text-align: justify;
+}
+
+/* ===========================
+   BOTÓN
+=========================== */
+.card button {
+    align-self: flex-start;
+    background: #b22234;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.card button:hover {
+    background: #8d1b29;
+    transform: scale(1.05);
+}
+
+.card button:active {
+    transform: scale(0.97);
+}
+
+/* ===========================
+   SCROLL
+=========================== */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #edf2f7;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #0f4c81;
+    border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #0c3c66;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 768px) {
+
+    .header {
+        padding: 24px 15px;
+    }
+
+    .header h1 {
+        font-size: 1.8rem;
+    }
+
+    .header p {
+        font-size: 0.95rem;
+    }
+
+    .grid-noticias {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .card h2 {
+        font-size: 1.15rem;
+    }
+
+    .card p {
+        font-size: 0.92rem;
+    }
+
+    .card button {
+        width: 100%;
+        text-align: center;
+    }
+}
